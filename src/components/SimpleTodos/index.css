@@ -3,8 +3,9 @@
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 100vh;
+  min-height: 100vh;
   padding: 20px;
+  font-family: Roboto;
 }
 
 .card {
@@ -12,7 +13,7 @@
   border-radius: 10px;
   width: 90vw;
   padding: 20px;
-  font-family: Roboto;
+
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -25,10 +26,42 @@
   font-weight: bold;
 }
 
+.add-container {
+  display: flex;
+  align-items: center;
+  width: 50%;
+}
+
+.task {
+  outline: none;
+  cursor: pointer;
+  padding-left: 10px;
+  font-size: 15px;
+  color: #000000;
+  border: 1px solid #ff8542;
+  border-radius: 8px;
+  height: 35px;
+  width: 100%;
+  margin-right: 20px;
+}
+
+.add-btn {
+  background: #ff8542;
+  border-radius: 8px;
+  padding: 5px 8px 5px 8px;
+  outline: none;
+  cursor: pointer;
+  color: #ffffff;
+  font-size: 15px;
+  border: none;
+  height: 35px;
+}
+
 .list-container {
   display: flex;
   flex-direction: column;
   justify-content: center;
   width: 80%;
   list-style-type: none;
+  padding: 0px;
 }

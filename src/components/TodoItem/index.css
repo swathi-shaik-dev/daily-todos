@@ -6,9 +6,57 @@
   margin: 5px;
 }
 
+@media (max-width: 768px) {
+  .todo {
+    flex-wrap: wrap;
+  }
+}
+
+.checkbox {
+  accent-color: #ff8542;
+}
+
 .text {
   color: #000000;
   font-size: 15px;
+}
+
+.strike {
+  text-decoration: line-through;
+  color: #ff8542;
+}
+
+.todo-change {
+  border: 1px solid #ff8542;
+  border-radius: 8px;
+  outline: none;
+  cursor: pointer;
+  font-size: 15px;
+  padding-left: 10px;
+  width: 50%;
+  height: 30px;
+}
+
+.change-task {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  font-size: 15px;
+  color: #000000;
+}
+
+.btn-container {
+  display: flex;
+  align-items: center;
+  width: 13%;
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .btn-container {
+    width: 100%;
+    justify-content: space-evenly;
+  }
 }
 
 .btn {
@@ -20,5 +68,17 @@
   cursor: pointer;
   outline: none;
   height: 30px;
-  width: 80px;
+  width: 50px;
+}
+
+.edit-btn {
+  background-color: transparent;
+  color: #ff8542;
+  font-size: 12px;
+  border: 1px solid #ff8542;
+  border-radius: 8px;
+  cursor: pointer;
+  outline: none;
+  height: 30px;
+  width: 50px;
 }
